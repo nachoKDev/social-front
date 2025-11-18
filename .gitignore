@@ -1,0 +1,9 @@
+﻿node_modules
+.dist
+vite.svg
+dist
+*.log
+pnpm-lock.yaml
+yarn.lock
+.DS_Store
+.env
